@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "progen3-moe-probe"
+version = "0.1.0"
+authors = [{name = "Max Zhuang"}]
+description = "Sparse routing, numerical precision and offline statistical replication for ProGen3 mixture-of-experts models"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = [
+    "numpy==2.4.4",
+    "torch==2.11.0",
+    "safetensors==0.8.0",
+    "jaxtyping==0.3.11",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==9.0.3",
+    "ruff==0.17.7",
+    "mypy==2.5.0",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["progen3_moe", "progen3_moe.analysis"]
+include-package-data = false
+
+[tool.setuptools.package-data]
+progen3_moe = ["py.typed"]
+
+[tool.ruff]
+target-version = "py311"
+src = ["src"]
+line-length = 108
+
+[tool.mypy]
+strict = true
+python_version = "3.11"
+files = ["src/progen3_moe", "scripts", "tests"]
+mypy_path = "$MYPY_CONFIG_FILE_DIR/src"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-ra"

@@ -1,0 +1,138 @@
+{
+  "universe": 2934,
+  "sites": 183,
+  "turnover": 8,
+  "jaccard": 0.7241379310344828,
+  "k": 50,
+  "assays": {
+    "AbundancePCA": {
+      "mean_y_arm": -0.1740090125177337,
+      "mean_y_ref": -0.1906987222182066,
+      "delta_mean_y": 0.0166897097004729,
+      "delta_V_k": 0.0166897097004729,
+      "bootstrap_site_dedup": {
+        "delta_mean_y": {
+          "estimate": 0.0166897097004729,
+          "se": 0.0138136653074069,
+          "ci_low": -0.03912273515474428,
+          "ci_high": 0.015304726151771347,
+          "n_boot": 1000,
+          "n_valid_draws": 1000,
+          "n_degenerate_draws": 0,
+          "n_units": 183
+        }
+      },
+      "bootstrap_quantile_mean": {
+        "delta_mean_y": {
+          "estimate": 0.0166897097004729,
+          "se": 0.01993486800728152,
+          "ci_low": -0.028705645260429787,
+          "ci_high": 0.05308430863978518,
+          "n_boot": 1000,
+          "n_valid_draws": 1000,
+          "n_degenerate_draws": 0,
+          "n_units": 183
+        }
+      }
+    },
+    "MoCHI -ddG_f": {
+      "mean_y_arm": -0.153464040666,
+      "mean_y_ref": -0.161428370086,
+      "delta_mean_y": 0.00796432942,
+      "delta_V_k": 0.00796432942,
+      "bootstrap_site_dedup": {
+        "delta_mean_y": {
+          "estimate": 0.00796432942,
+          "se": 0.01218748919927602,
+          "ci_low": -0.035105457466500005,
+          "ci_high": 0.01355012537049999,
+          "n_boot": 1000,
+          "n_valid_draws": 1000,
+          "n_degenerate_draws": 0,
+          "n_units": 183
+        }
+      },
+      "bootstrap_quantile_mean": {
+        "delta_mean_y": {
+          "estimate": 0.007964329419999971,
+          "se": 0.020821440250623862,
+          "ci_low": -0.0319460189878313,
+          "ci_high": 0.048708538976925286,
+          "n_boot": 1000,
+          "n_valid_draws": 1000,
+          "n_degenerate_draws": 0,
+          "n_units": 183
+        }
+      }
+    },
+    "RAF1 BindingPCA": {
+      "mean_y_arm": 0.01476431662700597,
+      "mean_y_ref": 0.01107881276781919,
+      "delta_mean_y": 0.0036855038591867787,
+      "delta_V_k": 0.0036855038591867787,
+      "bootstrap_site_dedup": {
+        "delta_mean_y": {
+          "estimate": 0.0036855038591867787,
+          "se": 0.0034591882172349546,
+          "ci_low": -0.005454839349137014,
+          "ci_high": 0.007678617307581199,
+          "n_boot": 1000,
+          "n_valid_draws": 1000,
+          "n_degenerate_draws": 0,
+          "n_units": 183
+        }
+      },
+      "bootstrap_quantile_mean": {
+        "delta_mean_y": {
+          "estimate": 0.00368550385918677,
+          "se": 0.006463012435265166,
+          "ci_low": -0.012301621762809013,
+          "ci_high": 0.013216904217065529,
+          "n_boot": 1000,
+          "n_valid_draws": 1000,
+          "n_degenerate_draws": 0,
+          "n_units": 183
+        }
+      }
+    }
+  },
+  "synthetic": {
+    "ids": [
+      "c",
+      "a",
+      "b",
+      "d"
+    ],
+    "score": [
+      2,
+      2,
+      2,
+      1
+    ],
+    "outcome": [
+      2,
+      5,
+      1,
+      9
+    ],
+    "sites": [
+      0,
+      1,
+      2,
+      0
+    ],
+    "multiplicity": [
+      2,
+      1,
+      0
+    ],
+    "k": 2,
+    "dedup_ids": [
+      "a",
+      "c"
+    ],
+    "dedup_mean": 3.5,
+    "weighted_mean": 3.2,
+    "mass": 2.5
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "scope": "frozen_panel_capture",
+  "date_utc": "2026-12-20",
+  "result": "pending_hardware_verification",
+  "last_completed_panel": "hardware_verification.json",
+  "comparison_performed": false,
+  "reason": "Allocation stopped before an assignment was recorded. The provider cause is unknown.",
+  "allocation_requests": 1,
+  "dispatches": 0,
+  "observations": 0,
+  "compared_fields": 0,
+  "mismatches": null,
+  "idle_confirmed": true,
+  "attempt_report_sha256": [
+    "a7badef93a3b9414deb9453e149cf509fb849dab40d9423e73b61aef38f76d8e"
+  ],
+  "panel_sha256": "009d2dfcdbbdb508c7b8c36f1f30c257efea76b567b7f7d2954d91ec4e54cbe2",
+  "oracle_sha256": "539dab45a8a320c2c05d01e9a4329dacf133408dc6eba6e0eafe79ec5aeb1b79",
+  "source_sha256": {
+    "__init__.py": "89c2e3550cc8ae1c920014500fe15c8313d1e1684f9a7b03eb9674e6bb0a09bd",
+    "artifacts.py": "8bb816c1fb1a18367476820f7fe00cd0464282e545b6288e3f9b840b17c8ded8",
+    "attribution.py": "3ad675381d3386a39c7a2fed58b9fa819934359cd77d6fc8292870a762e16e3c",
+    "diagnostics.py": "dd0c89ae35d79e20d960d08d75845a6a7545a1fc98dd7b0928f3fb29f90f86d0",
+    "model.py": "efe3ea2f1c072c5db6a4b612debbb4fffcac5319bd9dd0df42c9850ff3ed74dd",
+    "replay.py": "364289778251081001ef1d0af350ae44e5d3ee63c10e6ce4b3c0636eeffa8a3e",
+    "routing.py": "56dba394734b6cc112b21e78c3c41f6fca7f30a6e213e83549ef69ed9128fb3e",
+    "scoring.py": "781ff4e1eaef4597b88426b55f0b20684c006c69308be54c3cae956bde6840d9",
+    "types.py": "22cd518d1bbce404e39bb73498b9f6cce3d15dadcb90cffa57ffe16a34874e44"
+  },
+  "config_sha256": "a886bb07440331fb5eb523dac1e9d30256d9944167e353153204a918bdcea892",
+  "compact_path": "separate_cpu_tests",
+  "general_hardware_equivalence": false,
+  "scientific_approval": false
+}

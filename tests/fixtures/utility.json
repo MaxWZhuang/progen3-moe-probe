@@ -1,0 +1,95 @@
+{
+  "seed": 20260414,
+  "summaries": {
+    "utility": {
+      "estimate": -0.0008173423650518993,
+      "se": 0.002036195109883723,
+      "ci_low": -0.004944232366705529,
+      "ci_high": 0.0030741624131971922,
+      "n_boot": 1000,
+      "n_valid_draws": 1000,
+      "n_degenerate_draws": 0,
+      "n_units": 167
+    },
+    "utility_5000": {
+      "estimate": -0.0008173423650518993,
+      "se": 0.001985636231332439,
+      "ci_low": -0.004685901619159714,
+      "ci_high": 0.002964414742062998,
+      "n_boot": 5000,
+      "n_valid_draws": 5000,
+      "n_degenerate_draws": 0,
+      "n_units": 167
+    },
+    "pooled": {
+      "estimate": -0.001062741084783122,
+      "se": 0.0019089745634909,
+      "ci_low": -0.004866402049013172,
+      "ci_high": 0.0027336843550575455,
+      "n_boot": 1000,
+      "n_valid_draws": 1000,
+      "n_degenerate_draws": 0,
+      "n_units": 167
+    },
+    "equal_site_defined": {
+      "estimate": -0.0027684671313651446,
+      "se": 0.005369911434579074,
+      "ci_low": -0.014400507510245755,
+      "ci_high": 0.006307333361220925,
+      "n_boot": 1000,
+      "n_valid_draws": 1000,
+      "n_degenerate_draws": 0,
+      "n_units": 167
+    },
+    "pair_weighted": {
+      "estimate": -0.0002173913043478261,
+      "se": 0.0032835780316987843,
+      "ci_low": -0.007078541596889892,
+      "ci_high": 0.005864965027944504,
+      "n_boot": 1000,
+      "n_valid_draws": 1000,
+      "n_degenerate_draws": 0,
+      "n_units": 167
+    },
+    "filtered_ge_min_pairs": {
+      "estimate": -0.0001973468588507374,
+      "se": 0.003800846200514937,
+      "ci_low": -0.008062414055799301,
+      "ci_high": 0.006913220578228499,
+      "n_boot": 1000,
+      "n_valid_draws": 1000,
+      "n_degenerate_draws": 0,
+      "n_units": 167
+    }
+  },
+  "site_count": 167,
+  "site_order_digest": "91dd2bf6286d6b93b4f21391995e7787465090e3c02e6e5fe5af3fdea0e57150",
+  "snr_counts": [
+    166,
+    9200,
+    147
+  ],
+  "table": [
+    [
+      8989,
+      0,
+      548
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      575,
+      0,
+      15294
+    ]
+  ],
+  "fixed": 548,
+  "broken": 575,
+  "comparable": 25406,
+  "undefined": [
+    172
+  ]
+}

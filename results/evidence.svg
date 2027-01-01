@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="902" viewBox="0 0 1180 902" role="img" aria-labelledby="t d" font-family="Arial,sans-serif">
+<title id="t">Expert routing and numerical precision in ProGen3-339M</title>
+<desc id="d">Three panels show within-site concordance, rank correlation shifts and routing overlap with 95% intervals.</desc>
+<rect width="1180" height="902" fill="#fcfcfa"/>
+<text x="44" y="64" font-size="28" font-weight="600" fill="#2b2b2b" text-anchor="start">Expert routing and numerical precision in ProGen3-339M</text>
+<text x="44" y="92" font-size="16" font-weight="400" fill="#666666" text-anchor="start">KRAS4B   /   Estimates and 95% intervals</text>
+<line x1="44" y1="108" x2="1136" y2="108" stroke="#d6d6d0"/>
+<text x="44" y="140" font-size="17" font-weight="600" fill="#176d70" text-anchor="start">A · AbundancePCA within-site concordance, native minus wild-type replay</text>
+<text x="1136" y="140" font-size="13" font-weight="400" fill="#666666" text-anchor="end">estimate [95% interval]</text>
+<line x1="620.00" y1="162" x2="620.00" y2="294" stroke="#808080" stroke-dasharray="4 4"/>
+<path d="M380 294H860M380.00 294v5M500.00 294v5M620.00 294v5M740.00 294v5M860.00 294v5" fill="none" stroke="#444444"/>
+<text x="380" y="316" font-size="13" font-weight="400" fill="#444444" text-anchor="middle">-0.016</text>
+<text x="500" y="316" font-size="13" font-weight="400" fill="#444444" text-anchor="middle">-0.008</text>
+<text x="620" y="316" font-size="13" font-weight="400" fill="#444444" text-anchor="middle">0</text>
+<text x="740" y="316" font-size="13" font-weight="400" fill="#444444" text-anchor="middle">0.008</text>
+<text x="860" y="316" font-size="13" font-weight="400" fill="#444444" text-anchor="middle">0.016</text>
+<text x="56" y="183" font-size="15" font-weight="400" fill="#2b2b2b" text-anchor="start">Equal sites · 167 sites</text>
+<line x1="545.84" y1="178" x2="666.11" y2="178" stroke="#176d70" stroke-width="2.4"/>
+<circle cx="607.74" cy="178" r="5.5" fill="#176d70" stroke="#176d70" stroke-width="2"/>
+<text x="1136" y="183" font-size="15" font-weight="400" fill="#2b2b2b" text-anchor="end">-0.0008 [-0.0049, +0.0031]</text>
+<text x="56" y="215" font-size="15" font-weight="400" fill="#2b2b2b" text-anchor="start">Pooled pairs · 25,406 pairs</text>
+<line x1="547.00" y1="210" x2="661.01" y2="210" stroke="#176d70" stroke-width="2.4"/>
+<circle cx="604.06" cy="210" r="5.5" fill="#176d70" stroke="#176d70" stroke-width="2"/>
+<text x="1136" y="215" font-size="15" font-weight="400" fill="#2b2b2b" text-anchor="end">-0.0011 [-0.0049, +0.0027]</text>
+<text x="56" y="247" font-size="15" font-weight="400" fill="#2b2b2b" text-anchor="start">High SNR · 166 sites</text>
+<line x1="403.99" y1="242" x2="714.61" y2="242" stroke="#176d70" stroke-width="2.4"/>
+<circle cx="578.47" cy="242" r="5.5" fill="#176d70" stroke="#176d70" stroke-width="2"/>
+<text x="1136" y="247" font-size="15" font-weight="400" fill="#2b2b2b" text-anchor="end">-0.0028 [-0.0144, +0.0063]</text>
+<text x="56" y="279" font-size="15" font-weight="400" fill="#2b2b2b" text-anchor="start">High SNR · 9,200 pairs</text>
+<line x1="513.82" y1="274" x2="707.97" y2="274" stroke="#176d70" stroke-width="2.4"/>
+<circle cx="616.74" cy="274" r="5.5" fill="#176d70" stroke="#176d70" stroke-width="2"/>
+<text x="1136" y="279" font-size="15" font-weight="400" fill="#2b2b2b" text-anchor="end">-0.0002 [-0.0071, +0.0059]</text>
+<line x1="44" y1="330" x2="1136" y2="330" stroke="#d6d6d0"/>
+<text x="44" y="362" font-size="17" font-weight="600" fill="#a5490c" text-anchor="start">B · AbundancePCA change in global Spearman ρ, C_num minus A_32 · 3,066 variants</text>
+<text x="1136" y="362" font-size="13" font-weight="400" fill="#666666" text-anchor="end">estimate [95% interval]</text>
+<line x1="460.00" y1="384" x2="460.00" y2="484" stroke="#808080" stroke-dasharray="4 4"/>
+<path d="M380 484H860M380.00 484v5M460.00 484v5M540.00 484v5M620.00 484v5M700.00 484v5M780.00 484v5M860.00 484v5" fill="none" stroke="#444444"/>
+<text x="380" y="506" font-size="13" font-weight="400" fill="#444444" text-anchor="middle">-0.002</text>
+<text x="460" y="506" font-size="13" font-weight="400" fill="#444444" text-anchor="middle">0</text>
+<text x="540" y="506" font-size="13" font-weight="400" fill="#444444" text-anchor="middle">0.002</text>
+<text x="620" y="506" font-size="13" font-weight="400" fill="#444444" text-anchor="middle">0.004</text>
+<text x="700" y="506" font-size="13" font-weight="400" fill="#444444" text-anchor="middle">0.006</text>
+<text x="780" y="506" font-size="13" font-weight="400" fill="#444444" text-anchor="middle">0.008</text>
+<text x="860" y="506" font-size="13" font-weight="400" fill="#444444" text-anchor="middle">0.010</text>
+<text x="56" y="405" font-size="15" font-weight="400" fill="#2b2b2b" text-anchor="start">Uncorrected</text>
+<line x1="656.14" y1="400" x2="794.43" y2="400" stroke="#a5490c" stroke-width="2.4"/>
+<circle cx="724.30" cy="400" r="5.5" fill="#a5490c" stroke="#a5490c" stroke-width="2"/>
+<text x="1136" y="405" font-size="15" font-weight="400" fill="#2b2b2b" text-anchor="end">+0.0066 [+0.0049, +0.0084]</text>
+<text x="56" y="437" font-size="15" font-weight="400" fill="#2b2b2b" text-anchor="start">Subtract mean suffix shift</text>
+<line x1="475.66" y1="432" x2="534.98" y2="432" stroke="#a5490c" stroke-width="2.4"/>
+<circle cx="504.85" cy="432" r="5.5" fill="#a5490c" stroke="#a5490c" stroke-width="2"/>
+<text x="1136" y="437" font-size="15" font-weight="400" fill="#2b2b2b" text-anchor="end">+0.0011 [+0.0004, +0.0019]</text>
+<text x="56" y="469" font-size="15" font-weight="400" fill="#2b2b2b" text-anchor="start">Subtract mean total shift</text>
+<line x1="447.98" y1="464" x2="502.16" y2="464" stroke="#a5490c" stroke-width="2.4"/>
+<circle cx="474.15" cy="464" r="5.5" fill="#a5490c" stroke="#a5490c" stroke-width="2"/>
+<text x="1136" y="469" font-size="15" font-weight="400" fill="#2b2b2b" text-anchor="end">+0.0004 [-0.0003, +0.0011]</text>
+<line x1="44" y1="520" x2="1136" y2="520" stroke="#d6d6d0"/>
+<text x="44" y="552" font-size="17" font-weight="600" fill="#1f3a5f" text-anchor="start">C · Overlap of context and precision routing changes, odds ratio, log scale · 739 variants</text>
+<text x="1136" y="552" font-size="13" font-weight="400" fill="#666666" text-anchor="end">estimate [95% interval]</text>
+<line x1="412.32" y1="574" x2="412.32" y2="738" stroke="#808080" stroke-dasharray="4 4"/>
+<path d="M380 738H860M412.32 738v5M512.71 738v5M613.10 738v5M713.49 738v5M813.88 738v5" fill="none" stroke="#444444"/>
+<text x="412" y="760" font-size="13" font-weight="400" fill="#444444" text-anchor="middle">1</text>
+<text x="513" y="760" font-size="13" font-weight="400" fill="#444444" text-anchor="middle">2</text>
+<text x="613" y="760" font-size="13" font-weight="400" fill="#444444" text-anchor="middle">4</text>
+<text x="713" y="760" font-size="13" font-weight="400" fill="#444444" text-anchor="middle">8</text>
+<text x="814" y="760" font-size="13" font-weight="400" fill="#444444" text-anchor="middle">16</text>
+<text x="56" y="595" font-size="15" font-weight="400" fill="#2b2b2b" text-anchor="start">Unadjusted</text>
+<line x1="801.26" y1="590" x2="842.10" y2="590" stroke="#1f3a5f" stroke-width="2.4"/>
+<circle cx="821.64" cy="590" r="5.5" fill="#1f3a5f" stroke="#1f3a5f" stroke-width="2"/>
+<text x="1136" y="595" font-size="15" font-weight="400" fill="#2b2b2b" text-anchor="end">16.881 [14.665, 19.442]</text>
+<text x="56" y="627" font-size="15" font-weight="400" fill="#2b2b2b" text-anchor="start">WT margin · 100 bins</text>
+<line x1="530.86" y1="622" x2="547.00" y2="622" stroke="#1f3a5f" stroke-width="2.4"/>
+<circle cx="539.77" cy="622" r="5.5" fill="#1f3a5f" stroke="#1f3a5f" stroke-width="2"/>
+<text x="1136" y="627" font-size="15" font-weight="400" fill="#2b2b2b" text-anchor="end">2.411 [2.267, 2.534]</text>
+<text x="56" y="659" font-size="15" font-weight="400" fill="#2b2b2b" text-anchor="start">Mutant margin · 100 bins</text>
+<line x1="425.17" y1="654" x2="447.35" y2="654" stroke="#1f3a5f" stroke-width="2.4"/>
+<circle cx="436.76" cy="654" r="5.5" fill="#1f3a5f" stroke="#1f3a5f" stroke-width="2"/>
+<text x="1136" y="659" font-size="15" font-weight="400" fill="#2b2b2b" text-anchor="end">1.184 [1.093, 1.274]</text>
+<text x="56" y="691" font-size="15" font-weight="400" fill="#2b2b2b" text-anchor="start">Mutant margin · 500 bins</text>
+<line x1="419.39" y1="686" x2="441.33" y2="686" stroke="#1f3a5f" stroke-width="2.4"/>
+<circle cx="431.37" cy="686" r="5.5" fill="#1f3a5f" stroke="#1f3a5f" stroke-width="2"/>
+<text x="1136" y="691" font-size="15" font-weight="400" fill="#2b2b2b" text-anchor="end">1.141 [1.050, 1.222]</text>
+<text x="56" y="723" font-size="15" font-weight="400" fill="#2b2b2b" text-anchor="start">Joint spline · reduced</text>
+<line x1="426.84" y1="718" x2="451.48" y2="718" stroke="#1f3a5f" stroke-width="2.4"/>
+<circle cx="439.16" cy="718" r="5.5" fill="#ffffff" stroke="#1f3a5f" stroke-width="2"/>
+<text x="1136" y="723" font-size="15" font-weight="400" fill="#2b2b2b" text-anchor="end">1.204 [1.105, 1.310]</text>
+<text x="44" y="800" font-size="14" font-weight="400" fill="#555555" text-anchor="start">Intervals use 1,000 site resamples. The open circle uses a site-clustered interval for the spline.</text>
+<text x="44" y="818" font-size="14" font-weight="400" fill="#555555" text-anchor="start">A includes 2,967 variants at sites with at least 10 observations. B holds FP32 expert choices fixed.</text>
+<text x="44" y="836" font-size="14" font-weight="400" fill="#555555" text-anchor="start">B compares BF16 with FP32. The corrected rows subtract the mean shift of other variants at the site.</text>
+<text x="44" y="854" font-size="14" font-weight="400" fill="#555555" text-anchor="start">C bins FP32 logit margins within layers and adjusts for layer and domain in the binned rows.</text>
+<text x="44" y="872" font-size="14" font-weight="400" fill="#555555" text-anchor="start">The full spline showed quasi-separation. Mutant margins may mediate the association. C is descriptive.</text>
+</svg>

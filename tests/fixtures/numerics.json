@@ -1,0 +1,126 @@
+{
+  "attention_delta": 7.82012939453125e-05,
+  "scorer_reduction": 1.6690999700585962e-05,
+  "synthetic_reduction": -8.600234468758572e-05,
+  "sums": [
+    -935.4874877929688,
+    -935.4874017906241
+  ],
+  "scorer": {
+    "sum": 0.0,
+    "mean": 2.384185791015625e-07
+  },
+  "dla": {
+    "max_hidden_state_diff": 0.0,
+    "max_abs_logit_diff": 7.62939453125e-06,
+    "max_rel_logit_diff": 1.1920928955078125e-06
+  },
+  "strict_limits": {
+    "telescoping": 1e-12,
+    "max_hidden_state_diff": 1e-05,
+    "max_abs_logit_diff": 5e-05,
+    "max_rel_logit_diff": 1e-05
+  },
+  "replay": {
+    "fwd/recompute_softmax": {
+      "max_abs_logit_diff": 0.0,
+      "max_abs_ll_diff": 0.0,
+      "route_flips": 0,
+      "passed": true
+    },
+    "fwd/flipped_only_donor_weights": {
+      "max_abs_logit_diff": 0.0,
+      "max_abs_ll_diff": 0.0,
+      "route_flips": 0,
+      "passed": true
+    },
+    "fwd/all_site_donor_weights": {
+      "max_abs_logit_diff": 0.0,
+      "max_abs_ll_diff": 0.0,
+      "route_flips": 0,
+      "passed": true
+    },
+    "rev/recompute_softmax": {
+      "max_abs_logit_diff": 0.0,
+      "max_abs_ll_diff": 0.0,
+      "route_flips": 0,
+      "passed": true
+    },
+    "rev/flipped_only_donor_weights": {
+      "max_abs_logit_diff": 0.0,
+      "max_abs_ll_diff": 0.0,
+      "route_flips": 0,
+      "passed": true
+    },
+    "rev/all_site_donor_weights": {
+      "max_abs_logit_diff": 0.0,
+      "max_abs_ll_diff": 0.0,
+      "route_flips": 0,
+      "passed": true
+    }
+  },
+  "hardware": "pending_hardware_verification",
+  "capture_review": "pending",
+  "cone_cases": [
+    [
+      1,
+      8,
+      3,
+      1,
+      5
+    ],
+    [
+      1,
+      8,
+      3,
+      -1,
+      1
+    ],
+    [
+      1,
+      8,
+      1,
+      -1,
+      null
+    ],
+    [
+      1,
+      8,
+      8,
+      1,
+      null
+    ],
+    [
+      1,
+      8,
+      2,
+      -1,
+      null
+    ],
+    [
+      1,
+      8,
+      7,
+      1,
+      null
+    ]
+  ],
+  "tie_case": {
+    "outcomes": [
+      1,
+      1,
+      2,
+      3
+    ],
+    "scores": [
+      2,
+      3,
+      2,
+      4
+    ],
+    "comparable": 5,
+    "correct": 3,
+    "half": 1,
+    "wrong": 1
+  }
+}

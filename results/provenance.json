@@ -1,0 +1,71 @@
+{
+  "sources": {
+    "baseline": {
+      "report_sha256": "a23757a43819d049c787a6a3a851fec125ca24e36c9234db0c99ca3319b622ad",
+      "capture_sha256": "7f4250905ee17372e93693997b37ff265b8755794b9891cbc8c35a17545bedef",
+      "analysis_sha256": "aa309892c3b94819f4d535021663defc13ac4d1e88ba8f190cf98eaf63697fd3",
+      "review": "historical_review_pass"
+    },
+    "context": {
+      "report_sha256": "a298c4f64d6863c142a50acb447dc8490214e545e71661511938c8f492bf2202",
+      "capture_sha256": "fc9e2bbfa2db2d19ecf8bf66e56295e474278cf47e1501f663a6f7c1e39eb85a",
+      "analysis_sha256": "8ad82f8dc34b897b6c9e440c15a0825033236a588944ca7ed597697f5b897456",
+      "review": "historical_review_pass"
+    },
+    "fold": {
+      "report_sha256": "e38daec8b333c6db2d84c211e90e828c5bba2a182456061b44485ebbd5d43651",
+      "capture_sha256": "bae288604c1188ae59ac2b85f2b2ed81c8e77e6a0aaca08e743bfad1bc57a792",
+      "analysis_sha256": "bae288604c1188ae59ac2b85f2b2ed81c8e77e6a0aaca08e743bfad1bc57a792",
+      "review": "historical_review_pass"
+    },
+    "precision": {
+      "report_sha256": "25d099eaf607fc4aa086527e10a91421e9002b7850ab64d12640a6c28e2328ac",
+      "capture_sha256": "5a912a6987b316bc0503aac32f239ead484b8573ee32dd3664019ff6b1607b9e",
+      "analysis_sha256": "5a912a6987b316bc0503aac32f239ead484b8573ee32dd3664019ff6b1607b9e",
+      "review": "scoped_retrospective_pass",
+      "scope": "Archived precision results and the retrospective implementation comparison. Position and prefix checks are descriptive.",
+      "review_sha256": "d5a09b96448519c5caefff5ac4ed0e77218f4fe9485d06f3078815efb164a7c5",
+      "technical_review_sha256": "18cc8049c4fcb4609c74b830abc9e43032da237553beb220bf30cb2bdb85d08b",
+      "secondary_review_sha256": "024874b4566c041ae6ae20e96fbbde17f56525d97f2eeb176ba34104d76cf7eb"
+    },
+    "confounds": {
+      "report_sha256": "bc8793a04585d273ad1f295b8c3576b64fca6f5733030f0dd34be4973cd2bf3e",
+      "capture_sha256": null,
+      "analysis_sha256": "bd5a431a3de01b164e7f4908604d3d5f5a398db7076dea3095f9274357f271c7",
+      "review": "scoped_diagnostic_pass",
+      "scope": "Existing-data diagnostics only. Site and margin adjustments do not establish causation.",
+      "review_sha256": "bdd21488e6eb686feba75e550377c9d03be15ed8f97ce4faf07deac87e024492",
+      "technical_review_sha256": "18cc8049c4fcb4609c74b830abc9e43032da237553beb220bf30cb2bdb85d08b"
+    },
+    "controls": {
+      "report_sha256": "0f7d35b3faedae5f32ee09580a8a64617583595ab4d029a4d8954738429304e6",
+      "capture_sha256": "e33a532be5fc5556497d10797ce116bf6c585e04e1d5bc2648512f8355cb0721",
+      "analysis_sha256": "e33a532be5fc5556497d10797ce116bf6c585e04e1d5bc2648512f8355cb0721",
+      "review": "scoped_recovery_pass",
+      "scope": "Recovered numerical capture. The first allocation was interrupted. A separately authorized retry supplied the evidence. No retroactive launch approval.",
+      "review_sha256": "ff43089d38a09387110b2603f7446967729067ae2b8cae38b47e16cdd5ea1c2c",
+      "technical_review_sha256": "18cc8049c4fcb4609c74b830abc9e43032da237553beb220bf30cb2bdb85d08b"
+    }
+  },
+  "inputs": {
+    "donor_scores": "80a90b60f3e91ca3c39ff08b814f75400c6d25739044c6a7f3fad4a3db36af3b",
+    "kras_scores": "1b0070d1299308d0ba2d713e1889a9063cc8fdfd422098c78ce64589622d39cb",
+    "fold_scores": "0bc8b8944c0e1f2cfbc70e34e6769e9b43f2d7e9db04a0d085d90ee5b149ac49",
+    "gb1_scores": "ab78a9535dbb57e1f331be6cf7a74c77261a39f782fd55770bc83311267b0fad",
+    "context_scores": "d29e4738834e4ebdd40c145c621aec3c361ae3e599865714b8e73c027b6a39e3",
+    "precision_scores": "78a36c09bd73dd61f70e9bfac51a31b53584ee4f7fe1c836c8c97f0cf1c76813",
+    "runtime_margins": "46b7bfac100837967525d8be38e36b3d7f6bc1d69105d5fbbf38f4bc33e7d96b",
+    "paired_margins": "95ed3a04ee1a53da19d94b601387be6b71f61c9e3f56a9724b122f34b853a84c",
+    "references": "7ec9992000b6f243c03b5b22e46e14f24d44c6ceedc206cf6d7d49fa8d7003ca",
+    "calibration_panel": "0d64181154ac74efa122404f39b2e229e14710c96c1b7a4ff23df7889260d2f8",
+    "fold_panel": "2267101f09ae41de35e7450b94bdc42370085f5ca9673f8d179537911fa47481",
+    "fold_controls": "009f74222a5088626ddf9c30509e77296785e14bdae370a11a1b48d461d5af7c",
+    "reference_arrays": "848a05e581de5129fced958e530e33bb50aef001b8a6217a7e4c70e223e1ae11",
+    "calibration_arrays": "8d1f7af3a6b8456c4deeac7aa36faa7638d116e07b0dda0c6565aa6edf3772e9",
+    "prefix_arrays": "63a1b72aa86c6bc794eb327b4224ec0c64caa68082ce815ff6002edb54dabcb1",
+    "dense_arrays": "e4218da909f676ed0e06406b243957aa5b20718f9971dbf17f6ed21c7aabeab4",
+    "baseline_targets": "9a86b654158b22d1c3dac705be38ac145c6f69b8f02227d2ca72fba711687c40",
+    "precision_targets": "a64c69e0e95deba8d711b56d0cb26f33f1e9d330ecc00ea08f88780d96593925",
+    "router_routes": "ad6c629f3c9be2ab9db6581a5a03db7f2c395b4c85e990852e58cbdaf6c66c60"
+  }
+}

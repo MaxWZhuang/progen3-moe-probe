@@ -1,0 +1,37 @@
+{
+  "scope": "historical_frozen_panel",
+  "date_utc": "2026-12-17",
+  "release_commit": "06bcc91d52dd7638e85b205fec52fe2cc49ced52",
+  "result": "exact_match",
+  "sequences": 15,
+  "directions": {
+    "forward": 15,
+    "reverse": 15
+  },
+  "observations": 372,
+  "forwards": 696,
+  "compared_fields": 1424,
+  "fields_by_kind": {
+    "idx": 372,
+    "ll": 372,
+    "margin": 100,
+    "total": 372,
+    "w": 208
+  },
+  "mismatches": 0,
+  "device": "NVIDIA L4",
+  "capability": [
+    8,
+    9
+  ],
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "matmul_precision": "highest",
+  "matmul_tf32": false,
+  "cudnn_tf32": false,
+  "panel_sha256": "009d2dfcdbbdb508c7b8c36f1f30c257efea76b567b7f7d2954d91ec4e54cbe2",
+  "oracle_sha256": "539dab45a8a320c2c05d01e9a4329dacf133408dc6eba6e0eafe79ec5aeb1b79",
+  "observations_sha256": "e4b57418355e4adfdf93f62f1628193268f956b106a1c116fb537db8dda90e7b",
+  "receipt_sha256": "600d99e6c418efc2fb20d2fce0d393b4961a61f71bfdc1aedda2444395bf0d75",
+  "scientific_approval": false
+}

@@ -1,0 +1,24 @@
+{
+  "repo": "Profluent-Bio/progen3-339m",
+  "revision": "21a54f71fbdec67fbb7021993831c070db93a381",
+  "storage_dtype": "torch.bfloat16",
+  "parameters": 339245568,
+  "tensors": 175,
+  "files": [
+    {
+      "path": "config.json",
+      "size": 1251,
+      "sha256": "474cec66e13283f7190da5a6800e5dcd2eee0bfc6d358aed40fea423fe729bab"
+    },
+    {
+      "path": "generation_config.json",
+      "size": 132,
+      "sha256": "d364e7a98f3682768bb8d8355259770ef5faac38bc2b439e55ec519fa35dcfed"
+    },
+    {
+      "path": "model.safetensors",
+      "size": 678511536,
+      "sha256": "10aa34ce04ce8ef4da0c82ef05c6ba3e41d0b06c3e493fe712173581e1237b88"
+    }
+  ]
+}
